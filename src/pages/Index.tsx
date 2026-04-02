@@ -3,7 +3,7 @@ import Header from "@/components/Header";
 import ArticleCard from "@/components/ArticleCard";
 import { articles, categories, type Category } from "@/lib/articles";
 import { Button } from "@/components/ui/button";
-import { Sparkles } from "lucide-react";
+import logoHero from "@/assets/logo-hero.png";
 
 const Index = () => {
   const [activeCategory, setActiveCategory] = useState<Category | "Todos">("Todos");
@@ -17,13 +17,14 @@ const Index = () => {
       <Header />
 
       {/* Hero */}
-      <section className="border-b bg-card py-16 md:py-24">
+      <section className="border-b bg-card py-12 md:py-20">
         <div className="container mx-auto px-4 text-center">
-          <div className="mx-auto flex max-w-2xl flex-col items-center gap-4">
-            <Sparkles className="h-10 w-10 text-accent" />
-            <h1 className="text-3xl font-bold tracking-tight md:text-5xl">
-              Mentalidade em Cena
-            </h1>
+          <div className="mx-auto flex max-w-2xl flex-col items-center gap-6">
+            <img
+              src={logoHero}
+              alt="Mentalidade em Cena"
+              className="h-40 w-auto object-contain md:h-56"
+            />
             <p className="text-lg text-muted-foreground">
               Transformando filmes, séries, animes e doramas em lições poderosas de empreendedorismo e carreira.
             </p>
