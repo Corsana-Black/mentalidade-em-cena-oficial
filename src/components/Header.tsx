@@ -25,7 +25,7 @@ const Header = () => {
     <header className="sticky top-0 z-50 border-b border-border/40 bg-background/60 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 md:px-6">
         <Link to="/" className="flex items-center gap-2.5">
-          <img src={logoHero} alt="Mentalidade em Cena" className="h-9 w-9 rounded object-contain" />
+          <img src={logoHero} alt="Mentalidade em Cena" className="max-h-[48px] max-w-[240px] object-contain" />
           <span className="font-display text-lg font-bold tracking-tight">
             Mentalidade em Cena
           </span>
