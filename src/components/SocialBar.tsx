@@ -25,17 +25,17 @@ const socials = [
 
 const SocialBar = () => {
   return (
-    <div className="flex items-center gap-1">
+    <div className="flex items-center gap-2">
       {socials.map((s) => (
         <Button
           key={s.label}
           variant="ghost"
           size="icon"
           asChild
-          className="h-9 w-9 text-muted-foreground hover:text-primary"
+          className="h-12 w-12 text-primary opacity-100 hover:text-primary/80"
         >
           <a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label}>
-            <s.icon className="h-4 w-4" />
+            <s.icon className="h-8 w-8" />
           </a>
         </Button>
       ))}
