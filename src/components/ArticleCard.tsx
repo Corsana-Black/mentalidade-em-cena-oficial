@@ -2,32 +2,41 @@ import { Link } from "react-router-dom";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Clock } from "lucide-react";
 import type { Article } from "@/lib/articles";
 
-const ArticleCard = ({ article }: { article: Article }) => {
+const ArticleCard = ({ article, index = 0 }: { article: Article; index?: number }) => {
   return (
-    <Card className="group overflow-hidden transition-all hover:shadow-lg">
+    <Card
+      className="card-glow group overflow-hidden animate-fade-in"
+      style={{ animationDelay: `${index * 80}ms` }}
+    >
       <div className="aspect-video overflow-hidden">
         <img
           src={article.image}
           alt={article.title}
-          className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
           loading="lazy"
         />
       </div>
       <CardContent className="flex flex-col gap-3 p-5">
-        <Badge variant="secondary" className="w-fit text-xs">
-          {article.category}
-        </Badge>
-        <h3 className="font-semibold text-lg leading-tight line-clamp-2">
+        <div className="flex items-center justify-between">
+          <Badge variant="secondary" className="text-xs">
+            {article.category}
+          </Badge>
+          <span className="flex items-center gap-1 text-xs text-muted-foreground">
+            <Clock className="h-3.5 w-3.5" />
+            {article.readingTime} min
+          </span>
+        </div>
+        <h3 className="font-display text-lg font-semibold leading-tight line-clamp-2">
           {article.title}
         </h3>
         <p className="text-sm text-muted-foreground line-clamp-2">
           {article.lesson}
         </p>
         <Link to={`/artigo/${article.slug}`} className="mt-auto">
-          <Button variant="outline" size="sm" className="w-full gap-2">
+          <Button variant="outline" size="sm" className="w-full gap-2 min-h-[44px]">
             Ler Artigo <ArrowRight className="h-4 w-4" />
           </Button>
         </Link>
