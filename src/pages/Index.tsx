@@ -18,16 +18,20 @@ const Index = () => {
       <Header />
 
       {/* Hero — full width, cinematic */}
-      <section className="relative overflow-hidden border-b bg-gradient-to-br from-background via-background to-primary/10 py-16 md:py-24">
-        {/* Subtle gold radial glow */}
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,hsl(var(--gold)/0.08)_0%,transparent_70%)]" />
-        <div className="relative mx-auto flex max-w-3xl flex-col items-center gap-6 px-4 text-center">
+      <section className="relative flex min-h-[60vh] w-full items-center justify-center overflow-hidden border-b bg-background">
+        {/* Cinematic gradient overlay */}
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-background/30 to-background" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,hsl(var(--gold)/0.10)_0%,transparent_60%)]" />
+        <div className="relative flex w-full flex-col items-center gap-6 text-center">
           <img
             src={logoHero}
             alt="Mentalidade em Cena"
-            className="h-36 w-auto object-contain drop-shadow-2xl md:h-52 animate-fade-in"
+            className="w-full max-w-[80vw] object-contain drop-shadow-2xl animate-fade-in md:max-w-[80vw]"
           />
-          <p className="max-w-xl text-lg text-muted-foreground animate-fade-in" style={{ animationDelay: '150ms' }}>
+          <p
+            className="max-w-2xl px-4 text-lg text-muted-foreground animate-fade-in md:text-xl"
+            style={{ animationDelay: '150ms', textShadow: '0 2px 8px hsl(var(--background) / 0.8)' }}
+          >
             Transformando filmes, séries, animes e doramas em lições poderosas de empreendedorismo e carreira.
           </p>
         </div>
