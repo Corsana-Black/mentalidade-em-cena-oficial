@@ -70,7 +70,7 @@ const Header = () => {
             <SheetContent side="right" className="w-72 border-border/40 bg-background/95 backdrop-blur-xl">
               <SheetHeader>
                 <SheetTitle className="flex items-center gap-2 font-display">
-                  <img src={logoHero} alt="" className="h-8 w-8 rounded object-contain" />
+                  <img src={logoHero} alt="" className="max-h-[32px] max-w-[160px] object-contain" />
                   Menu
                 </SheetTitle>
               </SheetHeader>
