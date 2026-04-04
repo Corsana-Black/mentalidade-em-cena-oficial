@@ -116,7 +116,16 @@
   }
   .card-glow:hover {
     transform: translateY(-4px);
-    box-shadow: 0 8px 24px -6px hsl(var(--gold) / 0.25), 0 0 0 1px hsl(var(--gold) / 0.08);
+    box-shadow: 0 0 20px -4px hsl(var(--gold) / 0.35), 0 0 0 1px hsl(var(--gold) / 0.15);
+  }
+
+  .cyan-pulse {
+    animation: cyanPulse 4s ease-in-out infinite;
+  }
+
+  @keyframes cyanPulse {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 0.6; }
   }
 
   .animate-fade-in {

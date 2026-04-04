@@ -25,9 +25,10 @@ const Index = () => {
       <Header />
 
       {/* Hero */}
-      <section className="relative flex min-h-[60vh] w-full items-center justify-center overflow-hidden border-b bg-background">
+      <section className="relative flex min-h-[60vh] w-full items-center justify-center overflow-hidden border-b border-border/40 bg-background">
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-background/30 to-background" />
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,hsl(var(--gold)/0.10)_0%,transparent_60%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,hsl(var(--gold)/0.12)_0%,transparent_55%)] cyan-pulse" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,hsl(var(--gold)/0.08)_0%,transparent_40%)]" />
         <div className="relative flex w-full flex-col items-center gap-6 text-center">
           <img
             src={logoHero}
