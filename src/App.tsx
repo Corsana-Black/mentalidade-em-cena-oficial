@@ -7,6 +7,7 @@ import Index from "./pages/Index";
 import ArticlePage from "./pages/ArticlePage";
 import Auth from "./pages/Auth";
 import Biblioteca from "./pages/Biblioteca";
+import SearchResults from "./pages/SearchResults";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -22,6 +23,7 @@ const App = () => (
           <Route path="/artigo/:slug" element={<ArticlePage />} />
           <Route path="/auth" element={<Auth />} />
           <Route path="/biblioteca" element={<Biblioteca />} />
+          <Route path="/busca" element={<SearchResults />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

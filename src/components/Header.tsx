@@ -1,8 +1,9 @@
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Menu, X, BookOpen, Home, LogIn } from "lucide-react";
+import { Menu, BookOpen, Home, LogIn } from "lucide-react";
 import { useState } from "react";
 import ThemeToggle from "@/components/ThemeToggle";
+import SearchBar from "@/components/SearchBar";
 import logoHero from "@/assets/logo-hero.png";
 import {
   Sheet,
@@ -26,13 +27,14 @@ const Header = () => {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 md:px-6">
         <Link to="/" className="flex items-center gap-2.5">
           <img src={logoHero} alt="Mentalidade em Cena" className="max-h-[40px] max-w-[200px] object-contain" />
-          <span className="font-display text-lg font-bold tracking-tight">
+          <span className="font-display text-lg font-bold tracking-tight hidden sm:inline">
             Mentalidade em Cena
           </span>
         </Link>
 
         {/* Desktop nav */}
         <nav className="hidden items-center gap-1 md:flex">
+          <SearchBar />
           {navLinks.map((link) => (
             <Link
               key={link.to}
@@ -74,7 +76,10 @@ const Header = () => {
                   Menu
                 </SheetTitle>
               </SheetHeader>
-              <nav className="mt-8 flex flex-col gap-2">
+              <nav className="mt-6 flex flex-col gap-2">
+                <div className="px-3 pb-3">
+                  <SearchBar />
+                </div>
                 {navLinks.map((link) => (
                   <Link
                     key={link.to}
