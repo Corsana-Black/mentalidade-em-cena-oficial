@@ -73,7 +73,7 @@
 
 @layer base {
   * {
-    @apply border-border/[0.12];
+    @apply border-border;
   }
   html {
     scroll-behavior: smooth;
