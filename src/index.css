@@ -22,7 +22,7 @@
     --accent-foreground: 214 100% 4%;
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 98%;
-    --border: 195 100% 50%;
+    --border: 195 100% 50% / 0.12;
     --input: 214 80% 8%;
     --ring: 195 100% 50%;
     --radius: 0.625rem;
@@ -34,7 +34,7 @@
     --sidebar-primary-foreground: 214 100% 4%;
     --sidebar-accent: 214 60% 10%;
     --sidebar-accent-foreground: 195 60% 92%;
-    --sidebar-border: 195 100% 50%;
+    --sidebar-border: 195 100% 50% / 0.15;
     --sidebar-ring: 195 100% 50%;
   }
 
@@ -55,7 +55,7 @@
     --accent-foreground: 214 100% 3%;
     --destructive: 0 63% 31%;
     --destructive-foreground: 0 0% 98%;
-    --border: 195 100% 52%;
+    --border: 195 100% 52% / 0.12;
     --input: 214 80% 6%;
     --ring: 195 100% 52%;
     --gold: 195 100% 52%;
@@ -66,14 +66,14 @@
     --sidebar-primary-foreground: 214 100% 3%;
     --sidebar-accent: 214 60% 8%;
     --sidebar-accent-foreground: 195 60% 95%;
-    --sidebar-border: 195 100% 52%;
+    --sidebar-border: 195 100% 52% / 0.15;
     --sidebar-ring: 195 100% 52%;
   }
 }
 
 @layer base {
   * {
-    @apply border-border/[0.12];
+    @apply border-border;
   }
   html {
     scroll-behavior: smooth;
