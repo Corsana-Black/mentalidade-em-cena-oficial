@@ -22,7 +22,7 @@
     --accent-foreground: 214 100% 4%;
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 98%;
-    --border: 195 100% 50%;
+    --border: 195 100% 50% / 0.12;
     --input: 214 80% 8%;
     --ring: 195 100% 50%;
     --radius: 0.625rem;
