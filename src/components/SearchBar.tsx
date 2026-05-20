@@ -59,7 +59,7 @@ const SearchBar = () => {
           {results.map((a) => (
             <button
               key={a.id}
-              onClick={() => { navigate(`/artigo/${a.slug}`); setOpen(false); setQuery(""); }}
+              onClick={() => { navigate(`/article/${a.slug}`); setOpen(false); setQuery(""); }}
               className="flex w-full items-center gap-3 px-3 py-2.5 text-left transition-colors hover:bg-muted"
             >
               <img src={a.image} alt="" className="h-10 w-14 shrink-0 rounded object-cover" />

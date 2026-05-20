@@ -1,4 +1,4 @@
-export type Category = "Filmes" | "Séries" | "Animes" | "Doramas";
+export type Category = "Estratégia" | "Liderança" | "Comportamento" | "Vendas" | string;
 
 export interface Article {
   id: string;
@@ -133,4 +133,4 @@ export const articles: Article[] = [
   },
 ];
 
-export const categories: Category[] = ["Filmes", "Séries", "Animes", "Doramas"];
+export const categories: Category[] = ["Estratégia", "Liderança", "Comportamento", "Vendas"];

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#343022",
+                        "secondary": "#c8c6c4",
+                        "outline": "#99907e",
+                        "surface-container-lowest": "#0e0e13",
+                        "surface-container-high": "#2a292f",
+                        "surface-container-highest": "#35343a",
+                        "inverse-surface": "#e4e1e9",
+                        "surface-tint": "#e6c364",
+                        "outline-variant": "#4d4637",
+                        "error-container": "#93000a",
+                        "on-tertiary-fixed": "#1f1b0f",
+                        "on-primary-container": "#503d00",
+                        "on-background": "#e4e1e9",
+                        "background": "#131318",
+                        "surface-dim": "#131318",
+                        "on-error-container": "#ffdad6",
+                        "primary-fixed-dim": "#e6c364",
+                        "on-surface-variant": "#d0c5b2",
+                        "surface-bright": "#39383e",
+                        "on-tertiary-fixed-variant": "#4b4737",
+                        "surface-container-low": "#1b1b20",
+                        "secondary-fixed": "#e4e2df",
+                        "on-secondary-fixed": "#1b1c1a",
+                        "on-secondary-container": "#b9b8b6",
+                        "tertiary-fixed": "#eae2cd",
+                        "on-surface": "#e4e1e9",
+                        "surface": "#131318",
+                        "primary-container": "#c9a84c",
+                        "on-tertiary-container": "#443f31",
+                        "primary-fixed": "#ffe08f",
+                        "on-error": "#690005",
+                        "secondary-container": "#494947",
+                        "on-secondary-fixed-variant": "#474745",
+                        "inverse-primary": "#755b00",
+                        "surface-container": "#1f1f24",
+                        "tertiary-container": "#b2ab98",
+                        "secondary-fixed-dim": "#c8c6c4",
+                        "on-primary-fixed-variant": "#584400",
+                        "primary": "#e6c364",
+                        "error": "#ffb4ab",
+                        "on-primary": "#3d2e00",
+                        "on-secondary": "#30312f",
+                        "inverse-on-surface": "#303035",
+                        "tertiary-fixed-dim": "#cec6b2",
+                        "surface-variant": "#35343a",
+                        "tertiary": "#cec6b2",
+                        "on-primary-fixed": "#241a00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Playfair Display", "Noto Serif", "serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .gold-shimmer {
+            background: linear-gradient(to right, #FAF8F5 20%, #E6C364 40%, #E6C364 60%, #FAF8F5 80%);
+            background-size: 200% auto;
+            color: #FAF8F5;
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmer 4s linear infinite;
+        }
+        @keyframes shimmer {
+            to { background-position: 200% center; }
+        }
+        .hero-glow {
+            background: radial-gradient(circle, rgba(201, 168, 76, 0.15) 0%, rgba(13, 13, 18, 0) 70%);
+        }
+        .corner-accent {
+            width: 40px;
+            height: 40px;
+            border-color: #C9A84C;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary/30 selection:text-primary">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-transparent backdrop-blur-xl border-b border-[#C9A84C]/10 flex justify-between items-center px-12 py-6">
+<div class="text-2xl font-headline italic text-[#C9A84C]">Mentalidade em Cena</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-[#FAF8F5]/70 hover:text-[#E6C364] transition-colors duration-500 font-serif italic tracking-tight" href="#">Atelier</a>
+<a class="text-[#FAF8F5]/70 hover:text-[#E6C364] transition-colors duration-500 font-serif italic tracking-tight" href="#">Manifesto</a>
+<a class="text-[#FAF8F5]/70 hover:text-[#E6C364] transition-colors duration-500 font-serif italic tracking-tight" href="#">Coleções</a>
+<a class="text-[#FAF8F5]/70 hover:text-[#E6C364] transition-colors duration-500 font-serif italic tracking-tight" href="#">Edições</a>
+</div>
+<button class="bg-[#C9A84C] text-[#3D2E00] px-8 py-2 rounded-full font-bold hover:scale-95 duration-300 transition-transform">
+            Assinar
+        </button>
+</nav>
+<!-- Main Content Canvas -->
+<main class="relative">
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-center justify-center overflow-hidden bg-[#0D0D12]">
+<!-- Background Texture Layer -->
+<div class="absolute inset-0 z-0 opacity-15 grayscale mix-blend-overlay" data-alt="Deep dark obsidian marble texture with subtle white veins and rich organic patterns for a premium editorial background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDexV9mNoNnF8i40K578tXiFnqiClpawNbhOZcUtOkLpjo4e1VDQC6ADj0-DjlSpZcRppN1_CP8BSzo_ieAAC09MuOoxm2T7dNVbaa-eBW_Pb4g-5zzpYGsqBTsjqaxUBBwgJCkCQrjsCBdoNmH6NaqFOd13XYP8nvx8KNLxx22w327r80itUTMdzLoeIi5q7U9vHA4UZEY_xUBBz5fT2MELHOcVOOuos9kl4CqkRhnBg-zhHGRSwA8tXWmRbHx0dCk34xXvRM0rQ'); background-size: cover; background-position: center;">
+</div>
+<!-- Radial Glow -->
+<div class="absolute z-10 hero-glow w-full h-full pointer-events-none"></div>
+<!-- Vertical Background Text (Signature Component) -->
+<div class="absolute right-12 top-0 bottom-0 flex flex-col justify-center items-center opacity-[0.03] select-none pointer-events-none whitespace-nowrap overflow-hidden">
+<span class="font-headline text-[12rem] leading-none transform rotate-90">CINEMATOGRAPHIC</span>
+</div>
+<!-- Content Container -->
+<div class="relative z-20 w-full max-w-6xl px-12 flex flex-col items-center text-center">
+<!-- Corner Accents -->
+<div class="absolute -top-12 -left-4 corner-accent border-t border-l opacity-40"></div>
+<div class="absolute -top-12 -right-4 corner-accent border-t border-r opacity-40"></div>
+<div class="absolute -bottom-12 -left-4 corner-accent border-b border-l opacity-40"></div>
+<div class="absolute -bottom-12 -right-4 corner-accent border-b border-r opacity-40"></div>
+<!-- Badge -->
+<div class="mb-8 px-6 py-1.5 border border-primary/40 rounded-full">
+<span class="text-[10px] tracking-[0.3em] uppercase text-primary font-label">Editorial Cinematográfico</span>
+</div>
+<!-- Title Section -->
+<h1 class="font-headline text-7xl md:text-9xl tracking-tighter leading-none mb-6 select-none">
+<span class="text-[#FAF8F5]">Mentalidade</span>
+<span class="italic text-[#C9A84C] text-5xl md:text-7xl block md:inline mx-4">em</span>
+<span class="gold-shimmer">Cena</span>
+</h1>
+<!-- Divider -->
+<div class="w-24 h-px bg-gradient-to-r from-transparent via-[#C9A84C] to-transparent mb-8"></div>
+<!-- Subtitle -->
+<p class="max-w-2xl text-lg md:text-xl text-on-surface-variant font-light leading-relaxed tracking-wide">
+                    Transformando filmes, séries, animes e doramas em lições poderosas de <span class="text-[#FAF8F5] font-medium">empreendedorismo</span> e <span class="text-[#FAF8F5] font-medium">carreira</span>.
+                </p>
+<!-- Action -->
+<div class="mt-12">
+<button class="group relative px-10 py-4 overflow-hidden border border-[#C9A84C]/20 hover:border-[#C9A84C] transition-colors duration-500 rounded-none bg-surface-container-low">
+<span class="relative z-10 text-[10px] tracking-[0.3em] uppercase text-[#FAF8F5]">Explorar o Acervo</span>
+<div class="absolute inset-0 bg-gradient-to-r from-[#E6C364] to-[#C9A84C] opacity-0 group-hover:opacity-10 transition-opacity duration-500"></div>
+</button>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4">
+<span class="text-[9px] tracking-[0.4em] uppercase text-[#FAF8F5]/40 font-label">Scroll</span>
+<div class="w-px h-16 bg-gradient-to-b from-[#C9A84C] to-transparent"></div>
+</div>
+</section>
+<!-- Asymmetric Editorial Grid Section -->
+<section class="py-32 px-12 bg-[#0E0E13]">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
+<div class="md:col-span-5 relative">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden relative group">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000 scale-105 group-hover:scale-100" data-alt="Mood shot of a vintage film projector in a dimly lit studio with golden dust particles in the air" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8QsgoqMEZ0u4L5y_V-dwx70qSQ57Vplidx59VKgFHA2467djSa7QVEKu4dSRSlcGG0ECOBgbqbUuEWvBZG601rQuacoFOE3lS5v3dc1px2sSootG7F9Cemg0G8x1G_R4glCqEwAe9xRoB6wdNxX5mmyBMViVTtxxrOEzfyGgQ9E-jtnymmsNNh-OcaP2Kr0aidFOgtctt-giRyy1SJLyRhAnv4tWsQgR5W0qcump3EjCZKQMd54cVkRvTx50S6oRIcFrpWUQP1g"/>
+<div class="absolute inset-0 bg-background/40"></div>
+</div>
+<div class="absolute -bottom-8 -right-8 w-48 h-48 border border-primary/20 -z-10"></div>
+</div>
+<div class="md:col-span-7 pl-0 md:pl-12">
+<span class="text-primary font-label text-xs tracking-widest uppercase mb-4 block">A Curadoria</span>
+<h2 class="font-headline text-5xl text-[#FAF8F5] leading-tight mb-8">Onde a Sétima Arte encontra a Maestria dos Negócios.</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-10 max-w-xl">
+                        Não assistimos para entreter, assistimos para dissecar. Cada frame esconde uma estratégia, cada diálogo é um pitch de vendas, e cada arco de personagem é uma lição de liderança. Bem-vindo ao Atelier da Mentalidade.
+                    </p>
+<div class="flex items-center gap-4 group cursor-pointer">
+<span class="text-xs tracking-[0.2em] uppercase font-bold text-primary">Ler o Manifesto</span>
+<div class="h-px w-8 bg-primary group-hover:w-16 transition-all duration-500"></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-[#0E0E13] border-t border-[#C9A84C]/5 w-full py-16 px-12">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-lg font-headline text-[#FAF8F5]">Mentalidade em Cena</div>
+<div class="text-[#FAF8F5]/40 font-label text-[10px] tracking-[0.2em] uppercase text-center md:text-left">
+                © 2024 Mentalidade em Cena. The Nocturnal Curator.
+            </div>
+<div class="flex gap-8">
+<a class="text-[#FAF8F5]/40 hover:text-[#C9A84C] transition-all duration-700 font-label text-[10px] tracking-[0.2em] uppercase" href="#">Privacidade</a>
+<a class="text-[#FAF8F5]/40 hover:text-[#C9A84C] transition-all duration-700 font-label text-[10px] tracking-[0.2em] uppercase" href="#">Termos</a>
+<a class="text-[#FAF8F5]/40 hover:text-[#C9A84C] transition-all duration-700 font-label text-[10px] tracking-[0.2em] uppercase" href="#">Contato</a>
+</div>
+</div>
+</footer>
+</body></html>

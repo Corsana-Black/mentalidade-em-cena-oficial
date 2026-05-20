@@ -1,68 +1,110 @@
 import { Link } from "react-router-dom";
-import { Card, CardContent } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { ArrowRight, Clock, Eye, Heart, CalendarDays } from "lucide-react";
-import type { Article } from "@/lib/articles";
+import { ArrowRight, Eye, CalendarDays } from "lucide-react";
 
 const formatDate = (d: string) => {
+  if (!d) return "";
   const date = new Date(d);
   return date.toLocaleDateString("pt-BR", { day: "2-digit", month: "short", year: "numeric" });
 };
 
 const formatCount = (n: number) => n >= 1000 ? `${(n / 1000).toFixed(1)}k` : String(n);
 
-const ArticleCard = ({ article, index = 0 }: { article: Article; index?: number }) => {
+const ArticleCard = ({ article, index = 0, isFeatured = false }: { article: any; index?: number; isFeatured?: boolean }) => {
+  // Gracefully handle either type of article.
+  const image = article.image || article.image_url || "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=800&q=80";
+  const content = article.lesson || article.content || "";
+  const date = article.publishedAt || article.created_at || new Date().toISOString();
+  const slug = article.slug || article.id;
+
   return (
-    <Card
-      className="card-glow group overflow-hidden animate-fade-in"
+    <Link
+      to={`/article/${slug}`}
+      className={`group block w-full h-full ${isFeatured ? 'md:col-span-2' : ''}`}
       style={{ animationDelay: `${index * 80}ms` }}
     >
-      <div className="aspect-video overflow-hidden">
-        <img
-          src={article.image}
-          alt={article.title}
-          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-          loading="lazy"
-        />
-      </div>
-      <CardContent className="flex flex-col gap-3 p-5">
-        <div className="flex items-center justify-between">
-          <Badge variant="secondary" className="text-xs">
-            {article.category}
-          </Badge>
-          <span className="flex items-center gap-1 text-xs text-muted-foreground">
-            <Clock className="h-3.5 w-3.5" />
-            {article.readingTime} min
-          </span>
-        </div>
-        <h3 className="font-display text-lg font-semibold leading-tight line-clamp-2">
-          {article.title}
-        </h3>
-        <p className="text-sm text-muted-foreground line-clamp-2">
-          {article.lesson}
-        </p>
-        <div className="flex items-center gap-3 text-xs text-muted-foreground">
-          <span className="flex items-center gap-1">
-            <CalendarDays className="h-3 w-3" />
-            {formatDate(article.publishedAt)}
-          </span>
-          <span className="flex items-center gap-1">
-            <Eye className="h-3 w-3" />
-            {formatCount(article.views)}
-          </span>
-          <span className="flex items-center gap-1">
-            <Heart className="h-3 w-3" />
-            {formatCount(article.likes)}
-          </span>
-        </div>
-        <Link to={`/artigo/${article.slug}`} className="mt-auto">
-          <Button variant="outline" size="sm" className="w-full gap-2 min-h-[44px]">
-            Ler Artigo <ArrowRight className="h-4 w-4" />
-          </Button>
-        </Link>
-      </CardContent>
-    </Card>
+      <article
+        className="
+          bg-[#111118] rounded-xl border border-[#C9A84C]/15 overflow-hidden flex flex-col 
+          transition-all duration-500 hover:translate-y-[-8px] hover:shadow-[0_30px_60px_rgba(0,0,0,0.6)]
+          h-full w-full
+        "
+      >
+        {isFeatured ? (
+          <div className="grid grid-cols-1 md:grid-cols-2 h-full">
+            <div className="relative h-80 md:h-full overflow-hidden">
+              <img
+                src={image}
+                alt={article.title}
+                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                loading="lazy"
+              />
+              <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-[#111118] hidden md:block"></div>
+              <div className="absolute inset-0 bg-gradient-to-t from-[#111118] via-transparent to-transparent md:hidden"></div>
+            </div>
+            <div className="p-12 flex flex-col justify-center">
+              <div className="absolute top-6 left-6 md:static md:mb-6">
+                <span className="bg-[#0E0E13]/80 backdrop-blur-md px-4 py-1.5 rounded-full font-label text-[0.65rem] tracking-widest uppercase text-[#C9A84C]">
+                  {article.category || "Destaque"}
+                </span>
+              </div>
+              <div className="flex items-center gap-4 mb-4 text-[#D0C5B2]/60 font-label text-[0.7rem] uppercase tracking-widest">
+                <span>{formatDate(date)}</span>
+                <span className="w-1 h-1 bg-[#4d4637]/30 rounded-full"></span>
+                <span className="flex items-center gap-1">
+                  <span className="material-symbols-outlined text-sm">visibility</span> {formatCount(article.views || 0)}
+                </span>
+              </div>
+              <h3 className="text-4xl md:text-5xl font-headline text-[#FAF8F5] mb-8 leading-tight group-hover:text-[#E6C364] transition-colors">
+                {article.title}
+              </h3>
+              <p className="text-[#D0C5B2] text-lg mb-8 line-clamp-3 italic">
+                {content}
+              </p>
+              <button className="w-fit flex items-center gap-4 px-8 py-3 rounded-full bg-gradient-to-r from-[#E6C364] to-[#C9A84C] text-[#3d2e00] font-label text-[0.75rem] uppercase tracking-[0.15em] transition-all hover:shadow-[0_10px_30px_rgba(230,195,100,0.3)] active:scale-95">
+                <span>Decodificar</span>
+                <span className="material-symbols-outlined">arrow_outward</span>
+              </button>
+            </div>
+          </div>
+        ) : (
+          <>
+            <div className="relative h-80 overflow-hidden">
+              <img
+                src={image}
+                alt={article.title}
+                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                loading="lazy"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#111118] via-transparent to-transparent opacity-80"></div>
+              <div className="absolute top-6 left-6">
+                <span className="bg-[#0E0E13]/80 backdrop-blur-md px-4 py-1.5 rounded-full font-label text-[0.65rem] tracking-widest uppercase text-[#C9A84C]">
+                  {article.category || "Editorial"}
+                </span>
+              </div>
+            </div>
+            <div className="p-8 flex flex-col flex-grow">
+              <div className="flex items-center gap-4 mb-4 text-[#D0C5B2]/60 font-label text-[0.7rem] uppercase tracking-widest">
+                <span>{formatDate(date)}</span>
+                <span className="w-1 h-1 bg-[#4d4637]/30 rounded-full"></span>
+                <span className="flex items-center gap-1">
+                  <span className="material-symbols-outlined text-sm">visibility</span> {formatCount(article.views || 0)}
+                </span>
+              </div>
+              <h3 className="text-3xl font-headline text-[#FAF8F5] mb-6 leading-snug group-hover:text-[#E6C364] transition-colors">
+                {article.title}
+              </h3>
+              <div className="mt-auto flex justify-between items-center">
+                <button className="flex items-center gap-3 font-label text-[0.75rem] uppercase tracking-widest text-[#E6C364] group/btn">
+                  <span>Decodificar</span>
+                  <span className="material-symbols-outlined transition-transform group-hover/btn:translate-x-2">arrow_right_alt</span>
+                </button>
+              </div>
+            </div>
+          </>
+        )}
+      </article>
+    </Link>
   );
 };
 

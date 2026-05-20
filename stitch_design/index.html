@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Noto+Serif:wght@400;600;700&amp;family=Manrope:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-tertiary-container": "#3f403e",
+                "tertiary-container": "#acaba8",
+                "inverse-on-surface": "#303035",
+                "on-tertiary-fixed": "#1b1c1a",
+                "secondary-fixed-dim": "#c7c5d0",
+                "surface-dim": "#131318",
+                "secondary-container": "#494851",
+                "secondary": "#c7c5d0",
+                "on-primary-container": "#503d00",
+                "on-secondary-container": "#b9b7c1",
+                "error-container": "#93000a",
+                "primary-fixed-dim": "#e6c364",
+                "on-tertiary": "#30312f",
+                "outline": "#99907e",
+                "surface-bright": "#39383e",
+                "background": "#131318",
+                "primary-fixed": "#ffe08f",
+                "on-error": "#690005",
+                "surface-container-low": "#1b1b20",
+                "on-background": "#e4e1e9",
+                "surface-container-lowest": "#0e0e13",
+                "primary": "#e6c364",
+                "error": "#ffb4ab",
+                "surface-variant": "#35343a",
+                "on-error-container": "#ffdad6",
+                "tertiary-fixed-dim": "#c8c6c4",
+                "tertiary-fixed": "#e4e2df",
+                "primary-container": "#c9a84c",
+                "on-surface-variant": "#d0c5b2",
+                "inverse-primary": "#755b00",
+                "surface": "#131318",
+                "on-secondary-fixed": "#1b1b22",
+                "surface-container": "#1f1f24",
+                "on-surface": "#e4e1e9",
+                "on-tertiary-fixed-variant": "#474745",
+                "outline-variant": "#4d4637",
+                "on-primary-fixed": "#241a00",
+                "secondary-fixed": "#e4e1ec",
+                "on-primary": "#3d2e00",
+                "inverse-surface": "#e4e1e9",
+                "surface-container-highest": "#35343a",
+                "tertiary": "#c8c6c4",
+                "on-secondary": "#303038",
+                "surface-container-high": "#2a292f",
+                "on-primary-fixed-variant": "#584400",
+                "on-secondary-fixed-variant": "#46464e",
+                "surface-tint": "#e6c364"
+            },
+            "borderRadius": {
+                "DEFAULT": "1rem",
+                "lg": "2rem",
+                "xl": "2.5rem",
+                "full": "9999px"
+            },
+            "fontFamily": {
+                "headline": ["Playfair Display", "serif"],
+                "body": ["Noto Serif", "serif"],
+                "label": ["Manrope", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #0d0d12;
+            color: #e4e1e9;
+        }
+        .editorial-shadow {
+            box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+        }
+    </style>
+</head>
+<body class="font-body selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-[#131318]/70 backdrop-blur-[24px] bg-[#1B1B20]/15 border-b border-[#4D4637]/15 shadow-[0_20px_50px_rgba(0,0,0,0.4)]">
+<nav class="flex justify-between items-center px-12 py-6 w-full max-w-screen-2xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-[#E6C364] font-headline">
+                Mentalidade em Cena
+            </div>
+<div class="hidden md:flex items-center space-x-10">
+<a class="font-label text-[0.75rem] uppercase tracking-[0.1em] text-[#D0C5B2] hover:text-[#E6C364] transition-all duration-300" href="#">Atelier</a>
+<a class="font-label text-[0.75rem] uppercase tracking-[0.1em] text-[#D0C5B2] hover:text-[#E6C364] transition-all duration-300" href="#">Manifesto</a>
+<a class="font-label text-[0.75rem] uppercase tracking-[0.1em] text-[#E6C364] border-b border-[#E6C364] pb-1" href="#">Coleções</a>
+<a class="font-label text-[0.75rem] uppercase tracking-[0.1em] text-[#D0C5B2] hover:text-[#E6C364] transition-all duration-300" href="#">Edições</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="text-[#E6C364] transition-transform active:scale-95">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="text-[#E6C364] transition-transform active:scale-95">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="pt-40 pb-24 px-8 md:px-16 max-w-screen-2xl mx-auto">
+<!-- Hero Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-6">
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<span class="font-label text-[0.65rem] tracking-[0.2em] uppercase text-primary-container border border-primary-container/30 px-3 py-1 rounded-full bg-primary-container/5">
+                        Exclusivo
+                    </span>
+<div class="flex items-center gap-2 px-3 py-1 bg-surface-container-high rounded-full border border-outline-variant/10">
+<span class="w-1.5 h-1.5 bg-error rounded-full animate-pulse"></span>
+<span class="font-label text-[0.65rem] tracking-wider uppercase text-on-surface-variant">Live Supabase</span>
+</div>
+</div>
+<h1 class="text-6xl md:text-8xl font-headline text-[#FAF8F5] tracking-tighter leading-[1.1]">
+                    A Vitrine <br/> Premium
+                </h1>
+</div>
+<div class="max-w-md">
+<p class="text-on-surface-variant text-lg leading-relaxed italic">
+                    Uma curadoria meticulosa de narrativas visuais e ensaios técnicos desenhados para a elite digital. Explore a convergência entre arte e performance.
+                </p>
+</div>
+</div>
+<!-- Article Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Card 1 -->
+<article class="group bg-[#111118] rounded-xl border border-[#C9A84C]/15 overflow-hidden flex flex-col transition-all duration-500 hover:translate-y-[-8px] hover:shadow-[0_30px_60px_rgba(0,0,0,0.6)]">
+<div class="relative h-80 overflow-hidden">
+<img alt="Editorial Architecture" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="luxury minimalist villa at dusk with warm interior lighting reflecting on an infinity pool under a deep indigo sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAECZGpfdaVEXB4yBkVYpD5tIvJNHooCJ2IVHaHPsF6jmVXN700RC2FF140gDLMpmr05BGDwsEwFfes3j1VSbOzvDL6QqsVY1jSAYL07hxQL5ylIUqL0dp2jnPb6wT11lfAwVwFbpR0vylAPS3BkZWtZJnWQRFoG8qEO6aMdyYLdZF8_V_9U9iCNb_BsLEjlC_boTYKCrbSS8z4lEltxYMaVipDZBz3OWc-Z1PxtFp-OWgLIs-hvUhdOK1ns0syaf3SPoy1uzTRQw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#111118] via-transparent to-transparent opacity-80"></div>
+<div class="absolute top-6 left-6">
+<span class="bg-[#0E0E13]/80 backdrop-blur-md px-4 py-1.5 rounded-full font-label text-[0.65rem] tracking-widest uppercase text-[#C9A84C]">Arquitetura</span>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex items-center gap-4 mb-4 text-[#D0C5B2]/60 font-label text-[0.7rem] uppercase tracking-widest">
+<span>24 Mai 2024</span>
+<span class="w-1 h-1 bg-outline-variant/30 rounded-full"></span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="visibility">visibility</span> 1.2k
+                        </span>
+</div>
+<h3 class="text-3xl font-headline text-[#FAF8F5] mb-6 leading-snug group-hover:text-primary transition-colors">A Geometria do Silêncio nos Espaços Modernos</h3>
+<div class="mt-auto flex justify-between items-center">
+<button class="flex items-center gap-3 font-label text-[0.75rem] uppercase tracking-widest text-primary group/btn">
+<span>Decodificar</span>
+<span class="material-symbols-outlined transition-transform group-hover/btn:translate-x-2" data-icon="arrow_right_alt">arrow_right_alt</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="group bg-[#111118] rounded-xl border border-[#C9A84C]/15 overflow-hidden flex flex-col transition-all duration-500 hover:translate-y-[-8px] hover:shadow-[0_30px_60px_rgba(0,0,0,0.6)]">
+<div class="relative h-80 overflow-hidden">
+<img alt="Fashion Editorial" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="high-fashion portrait of a model in shadows wearing a textured metallic golden garment with dramatic chiaroscuro lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA58e6oVbkNUgmc9PEBSMnuYwN3sdn0kY4Q18WkcLcy5jf9lK-Old2piAPwhOKJFNZXwcisP6qswqmqjhwQ60bZ-YBSmYUIOhwKGjKxu6wKR7CB6GnpP9DLLsD5_LFKjyjI289sW3o2fLi1zC_KAgME76dU46jBQ5lXUPv9ph6pZZmiHuFnqOnx2pVBplxclDpS8y4JDKyzhJ_nRSxO4Kt6jmERH-CuIG8ku_Jxr8kNmWJwdlqYCxCEO5eutMPRua2CH3JWGLqflg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#111118] via-transparent to-transparent opacity-80"></div>
+<div class="absolute top-6 left-6">
+<span class="bg-[#0E0E13]/80 backdrop-blur-md px-4 py-1.5 rounded-full font-label text-[0.65rem] tracking-widest uppercase text-[#C9A84C]">Vanguarda</span>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex items-center gap-4 mb-4 text-[#D0C5B2]/60 font-label text-[0.7rem] uppercase tracking-widest">
+<span>18 Mai 2024</span>
+<span class="w-1 h-1 bg-outline-variant/30 rounded-full"></span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="visibility">visibility</span> 3.5k
+                        </span>
+</div>
+<h3 class="text-3xl font-headline text-[#FAF8F5] mb-6 leading-snug group-hover:text-primary transition-colors">O Renascimento da Textura na Era Digital</h3>
+<div class="mt-auto flex justify-between items-center">
+<button class="flex items-center gap-3 font-label text-[0.75rem] uppercase tracking-widest text-primary group/btn">
+<span>Decodificar</span>
+<span class="material-symbols-outlined transition-transform group-hover/btn:translate-x-2" data-icon="arrow_right_alt">arrow_right_alt</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="group bg-[#111118] rounded-xl border border-[#C9A84C]/15 overflow-hidden flex flex-col transition-all duration-500 hover:translate-y-[-8px] hover:shadow-[0_30px_60px_rgba(0,0,0,0.6)]">
+<div class="relative h-80 overflow-hidden">
+<img alt="Tech Noir" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="ultra-modern glass server room with glowing amber circuit patterns and deep obsidian reflective surfaces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIsP0hNm83Aj6MzjmkarAF6sAGgGb_IjhvLSwbhIuoV1LB2FMSSdUAuP1p7EKoPBNj7fVg_4RbDt-i4lwVDtCrjFCFvsiGlO8bqnVtXT3DovKNHzxkQyD--qREmZ3z30CTEwnNAWp9W6qUiFDS8DP_HEYMZ9pVDRV-ktYhWR4cOL_EwCe62GAVN4Q2aJ1HzCceLpPGIaf7s4FTwF0vA9JiVV4F8IdD9SOsmCM6Z612PwegF1LqFHTzXI1uMzHOuLM9MZ47JwffTg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#111118] via-transparent to-transparent opacity-80"></div>
+<div class="absolute top-6 left-6">
+<span class="bg-[#0E0E13]/80 backdrop-blur-md px-4 py-1.5 rounded-full font-label text-[0.65rem] tracking-widest uppercase text-[#C9A84C]">Sistemas</span>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex items-center gap-4 mb-4 text-[#D0C5B2]/60 font-label text-[0.7rem] uppercase tracking-widest">
+<span>12 Mai 2024</span>
+<span class="w-1 h-1 bg-outline-variant/30 rounded-full"></span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="visibility">visibility</span> 890
+                        </span>
+</div>
+<h3 class="text-3xl font-headline text-[#FAF8F5] mb-6 leading-snug group-hover:text-primary transition-colors">Algoritmos de Luxo: A Nova Curadoria IA</h3>
+<div class="mt-auto flex justify-between items-center">
+<button class="flex items-center gap-3 font-label text-[0.75rem] uppercase tracking-widest text-primary group/btn">
+<span>Decodificar</span>
+<span class="material-symbols-outlined transition-transform group-hover/btn:translate-x-2" data-icon="arrow_right_alt">arrow_right_alt</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 4 (Asymmetric Offset Example) -->
+<article class="group bg-[#111118] rounded-xl border border-[#C9A84C]/15 overflow-hidden flex flex-col transition-all duration-500 hover:translate-y-[-8px] hover:shadow-[0_30px_60px_rgba(0,0,0,0.6)] md:col-span-2">
+<div class="grid grid-cols-1 md:grid-cols-2 h-full">
+<div class="relative h-80 md:h-full overflow-hidden">
+<img alt="Luxury Still Life" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="macro close-up of high-end perfume bottle on velvet with golden liquid and floating dust motes in soft light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsCUmjIOAvKlxgvWNa34A9JNWOgwoqqdFTtn1qxL5vpDkMs95HFkHZG8_gESKNdkM4oLjhc0LckQPdI15jbqLZWow7TU11YcGM-NNXhyLhR2YCX9atUiZvUY0v93wQrvMDOvEUbA1ocy8Nw1dPPsiyMeeWbDJ8gSUYLLLjMxSKTDVoceonZyfiseKuBcZoBvNJG1y6DD1MBI3CW5N9G4a_-yFWee39ts5D-7OB3lS7HBUYz1qXKVPgZhI2KSY7txHq4eatmqPpEg"/>
+<div class="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-[#111118] hidden md:block"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-[#111118] via-transparent to-transparent md:hidden"></div>
+</div>
+<div class="p-12 flex flex-col justify-center">
+<div class="absolute top-6 left-6 md:static md:mb-6">
+<span class="bg-[#0E0E13]/80 backdrop-blur-md px-4 py-1.5 rounded-full font-label text-[0.65rem] tracking-widest uppercase text-[#C9A84C]">Destaque</span>
+</div>
+<div class="flex items-center gap-4 mb-4 text-[#D0C5B2]/60 font-label text-[0.7rem] uppercase tracking-widest">
+<span>05 Mai 2024</span>
+<span class="w-1 h-1 bg-outline-variant/30 rounded-full"></span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="visibility">visibility</span> 5.8k
+                            </span>
+</div>
+<h3 class="text-4xl md:text-5xl font-headline text-[#FAF8F5] mb-8 leading-tight group-hover:text-primary transition-colors">A Estética da Efemeridade no Mercado de Luxo</h3>
+<p class="text-[#D0C5B2] text-lg mb-8 line-clamp-3 italic">
+                            Uma análise profunda sobre como marcas globais estão utilizando o minimalismo extremo para redefinir o conceito de exclusividade no século XXI.
+                        </p>
+<button class="w-fit flex items-center gap-4 px-8 py-3 rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label text-[0.75rem] uppercase tracking-[0.15em] transition-all hover:shadow-[0_10px_30px_rgba(230,195,100,0.3)] active:scale-95">
+<span>Ler Artigo Completo</span>
+<span class="material-symbols-outlined" data-icon="arrow_outward">arrow_outward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 5 -->
+<article class="group bg-[#111118] rounded-xl border border-[#C9A84C]/15 overflow-hidden flex flex-col transition-all duration-500 hover:translate-y-[-8px] hover:shadow-[0_30px_60px_rgba(0,0,0,0.6)]">
+<div class="relative h-80 overflow-hidden">
+<img alt="Minimalist Object" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="floating minimalist analog watch over a dark sand surface with dramatic directional sunlight and shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAp90ZNFtKow0DeSwLj49mKqYR5-LUsvMxQ1iT-I5ZKMzOjZ-qUirUfxE6qNAmTjgA8aptWb67AVVx7K0d9YeHlNw80SEAmoWARKfblGg_0Yrk8ECM0Foy1vUHkRVts-MyHSb0l8qZVyfzOozDiGNVSZlNImmJXZx1YPYRNAGqCVT4mXLNM44AwBxxVK6nvAYrsRc2dMJCAwmNFq9aJT9hOd0JsbJihqPxqmGTNsk2GVBz1UylX6PK0pAWD0UrKTQ52WcyhcvDebA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#111118] via-transparent to-transparent opacity-80"></div>
+<div class="absolute top-6 left-6">
+<span class="bg-[#0E0E13]/80 backdrop-blur-md px-4 py-1.5 rounded-full font-label text-[0.65rem] tracking-widest uppercase text-[#C9A84C]">Relojoaria</span>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex items-center gap-4 mb-4 text-[#D0C5B2]/60 font-label text-[0.7rem] uppercase tracking-widest">
+<span>01 Mai 2024</span>
+<span class="w-1 h-1 bg-outline-variant/30 rounded-full"></span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="visibility">visibility</span> 2.1k
+                        </span>
+</div>
+<h3 class="text-3xl font-headline text-[#FAF8F5] mb-6 leading-snug group-hover:text-primary transition-colors">Cronometria e o Valor Percebido do Tempo</h3>
+<div class="mt-auto flex justify-between items-center">
+<button class="flex items-center gap-3 font-label text-[0.75rem] uppercase tracking-widest text-primary group/btn">
+<span>Decodificar</span>
+<span class="material-symbols-outlined transition-transform group-hover/btn:translate-x-2" data-icon="arrow_right_alt">arrow_right_alt</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0E0E13] w-full py-16 border-t border-[#4D4637]/10">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 gap-8 w-full max-w-screen-2xl mx-auto">
+<div class="text-lg font-headline text-[#E6C364]">
+                Mentalidade em Cena
+            </div>
+<div class="flex flex-wrap justify-center gap-10">
+<a class="font-label text-[0.75rem] tracking-widest uppercase text-[#D0C5B2]/60 hover:text-[#E6C364] transition-colors duration-500" href="#">Privacidade</a>
+<a class="font-label text-[0.75rem] tracking-widest uppercase text-[#D0C5B2]/60 hover:text-[#E6C364] transition-colors duration-500" href="#">Termos</a>
+<a class="font-label text-[0.75rem] tracking-widest uppercase text-[#D0C5B2]/60 hover:text-[#E6C364] transition-colors duration-500" href="#">Curadoria</a>
+<a class="font-label text-[0.75rem] tracking-widest uppercase text-[#D0C5B2]/60 hover:text-[#E6C364] transition-colors duration-500" href="#">Contato</a>
+</div>
+<div class="font-label text-[0.75rem] tracking-widest uppercase text-[#D0C5B2]/40 text-center md:text-right">
+                © 2024 Mentalidade em Cena. Cinematic Stillness.
+            </div>
+</div>
+</footer>
+</body></html>
