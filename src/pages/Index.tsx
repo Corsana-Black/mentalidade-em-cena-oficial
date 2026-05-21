@@ -40,6 +40,16 @@ const Index = () => {
   // ── Supabase fetch (PRESERVED E APRIMORADO) ──
   useEffect(() => {
     const fetchArticles = async () => {
+      // Teste direto solicitado pelo usuário
+      const { data: testData, error: testError } = await supabase
+        .from('articles')
+        .select('*')
+        .limit(3);
+      console.log('TEST data:', testData);
+      console.log('TEST error:', testError);
+      console.log('SUPABASE URL:', import.meta.env.VITE_SUPABASE_URL);
+
+      console.log('SUPABASE URL:', import.meta.env.VITE_SUPABASE_URL);
       let query = supabase.from('articles').select('*').order('created_at', { ascending: false });
       
       if (categoryParam && categories.includes(categoryParam as Category)) {
@@ -47,6 +57,8 @@ const Index = () => {
       }
       
       const { data, error } = await query;
+      console.log('articles fetch data:', data);
+      console.log('articles fetch error:', error);
       if (!error && data) {
         setDbArticles(data);
       } else {

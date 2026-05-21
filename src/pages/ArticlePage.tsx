@@ -60,6 +60,8 @@ const ArticlePage = () => {
       if (!id) return;
 
       const { data, error } = await supabase.from('articles').select('*').eq('id', id).single();
+      console.log('ArticlePage fetch data:', data);
+      console.log('ArticlePage fetch error:', error);
       
       if (!error && data) {
         setArticle(data);
