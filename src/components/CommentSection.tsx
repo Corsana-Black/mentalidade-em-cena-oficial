@@ -148,7 +148,7 @@ const CommentSection = ({ articleId, user }: CommentSectionProps) => {
           <span className="text-[#C9A84C] font-sans text-[10px] tracking-[0.25em] uppercase font-bold block mb-1">
             Act IV
           </span>
-          <h2 className="font-['Playfair_Display'] text-3xl font-bold text-[#FAF8F5]">
+          <h2 className="font-['Playfair_Display'] text-2xl md:text-3xl font-bold text-[#FAF8F5]">
             O Fórum da Crítica
           </h2>
         </div>
@@ -159,10 +159,10 @@ const CommentSection = ({ articleId, user }: CommentSectionProps) => {
       <div className="mb-12">
         {user ? (
           <form onSubmit={handleSubmit} className="space-y-4">
-            <div className="relative rounded-[2rem] border border-[#C9A84C]/15 bg-[#111118]/40 p-5 focus-within:border-[#C9A84C]/40 focus-within:shadow-[0_0_30px_rgba(201,168,76,0.05)] transition-all duration-500">
+            <div className="relative rounded-2xl sm:rounded-[2rem] border border-[#C9A84C]/15 bg-[#111118]/40 p-4 sm:p-5 focus-within:border-[#C9A84C]/40 focus-within:shadow-[0_0_30px_rgba(201,168,76,0.05)] transition-all duration-500">
               {/* Noise texture overlay */}
               <div
-                className="absolute inset-0 pointer-events-none rounded-[2rem] opacity-[0.02] mix-blend-overlay"
+                className="absolute inset-0 pointer-events-none rounded-2xl sm:rounded-[2rem] opacity-[0.02] mix-blend-overlay"
                 style={{
                   backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23n)'/%3E%3C/svg%3E")`,
                 }}
@@ -194,7 +194,7 @@ const CommentSection = ({ articleId, user }: CommentSectionProps) => {
               <Button
                 type="submit"
                 disabled={isSubmitting || !newComment.trim()}
-                className="rounded-full bg-[#C9A84C] text-[#0D0D12] hover:bg-[#C9A84C]/90 border-none font-sans font-semibold tracking-wider uppercase text-xs px-8 py-6 h-auto shadow-[0_4px_20px_rgba(201,168,76,0.15)] hover:scale-[1.03] transition-all duration-400 ease-[cubic-bezier(0.25,0.46,0.45,0.94)] flex items-center gap-2"
+                className="w-full sm:w-auto justify-center rounded-full bg-[#C9A84C] text-[#0D0D12] hover:bg-[#C9A84C]/90 border-none font-sans font-semibold tracking-wider uppercase text-xs px-8 py-6 h-auto shadow-[0_4px_20px_rgba(201,168,76,0.15)] hover:scale-[1.03] transition-all duration-400 ease-[cubic-bezier(0.25,0.46,0.45,0.94)] flex items-center gap-2"
               >
                 {isSubmitting ? (
                   <>
@@ -210,7 +210,7 @@ const CommentSection = ({ articleId, user }: CommentSectionProps) => {
             </div>
           </form>
         ) : (
-          <div className="relative rounded-[2rem] border border-[#C9A84C]/10 bg-[#111118]/30 p-8 text-center overflow-hidden shadow-2xl backdrop-blur-md">
+          <div className="relative rounded-2xl sm:rounded-[2rem] border border-[#C9A84C]/10 bg-[#111118]/30 p-6 sm:p-8 text-center overflow-hidden shadow-2xl backdrop-blur-md">
             {/* Inner champagne glow */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-[radial-gradient(circle,rgba(201,168,76,0.03)_0%,transparent_70%)] pointer-events-none" />
             
@@ -226,7 +226,7 @@ const CommentSection = ({ articleId, user }: CommentSectionProps) => {
               </p>
               <Button
                 onClick={handleLoginRedirect}
-                className="rounded-full bg-[#C9A84C] text-[#0D0D12] hover:bg-[#C9A84C]/90 font-sans font-semibold tracking-widest uppercase text-xs px-8 py-5 h-auto hover:scale-[1.03] transition-all duration-400 ease-[cubic-bezier(0.25,0.46,0.45,0.94)] shadow-[0_4px_25px_rgba(201,168,76,0.1)] border-none"
+                className="w-full sm:w-auto justify-center rounded-full bg-[#C9A84C] text-[#0D0D12] hover:bg-[#C9A84C]/90 font-sans font-semibold tracking-widest uppercase text-xs px-8 py-5 h-auto hover:scale-[1.03] transition-all duration-400 ease-[cubic-bezier(0.25,0.46,0.45,0.94)] shadow-[0_4px_25px_rgba(201,168,76,0.1)] border-none"
               >
                 Acessar Minha Conta
               </Button>
@@ -251,7 +251,7 @@ const CommentSection = ({ articleId, user }: CommentSectionProps) => {
               return (
                 <div
                   key={comment.id}
-                  className="comment-card relative rounded-[2.5rem] border border-[#C9A84C]/[0.05] bg-[#111118]/40 p-6 md:p-8 hover:border-[#C9A84C]/15 hover:bg-[#111118]/60 transition-all duration-500 ease-[cubic-bezier(0.25,0.46,0.45,0.94)] group/comment shadow-lg overflow-hidden"
+                  className="comment-card relative rounded-2xl md:rounded-[2.5rem] border border-[#C9A84C]/[0.05] bg-[#111118]/40 p-4 sm:p-6 md:p-8 hover:border-[#C9A84C]/15 hover:bg-[#111118]/60 transition-all duration-500 ease-[cubic-bezier(0.25,0.46,0.45,0.94)] group/comment shadow-lg overflow-hidden"
                 >
                   {/* Subtle inner card glow on hover */}
                   <div className="absolute top-0 right-0 w-32 h-32 bg-[radial-gradient(ellipse_at_top_right,rgba(201,168,76,0.03)_0%,transparent_70%)] pointer-events-none opacity-0 group-hover/comment:opacity-100 transition-opacity duration-700" />
@@ -279,7 +279,7 @@ const CommentSection = ({ articleId, user }: CommentSectionProps) => {
             })}
           </div>
         ) : (
-          <div className="text-center py-24 rounded-[2.5rem] border border-dashed border-[#C9A84C]/10 bg-[#111118]/10">
+          <div className="text-center py-12 md:py-24 px-4 rounded-2xl md:rounded-[2.5rem] border border-dashed border-[#C9A84C]/10 bg-[#111118]/10">
             <MessageSquare className="h-8 w-8 text-[#C9A84C]/30 mx-auto mb-4" />
             <h4 className="font-['Playfair_Display'] text-lg font-bold text-zinc-400 mb-2">
               O silêncio impera na sala

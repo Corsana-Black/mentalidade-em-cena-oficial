@@ -179,7 +179,7 @@ const ArticlePage = () => {
       <Header />
 
       <main className="relative z-10 pt-32 pb-24">
-        <div className="max-w-[750px] mx-auto px-6 md:px-0">
+        <div className="max-w-[750px] mx-auto px-4 sm:px-6 md:px-8 lg:px-0">
           
           <Link to="/" className="back-btn block">
             <Button variant="ghost" size="sm" className="mb-12 gap-2 text-zinc-600 dark:text-zinc-400 dark:hover:text-[#d97706] hover:text-black hover:bg-transparent transition-colors p-0">
@@ -192,7 +192,7 @@ const ArticlePage = () => {
               {article.category}
             </Badge>
 
-            <h1 className="article-title font-serif text-5xl md:text-6xl lg:text-7xl leading-[1.1] tracking-tight mb-8 text-[#0D0D12] dark:text-[#FAF8F5]">
+            <h1 className="article-title font-serif text-3xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.1] tracking-tight mb-8 text-[#0D0D12] dark:text-[#FAF8F5]">
               {article.title}
             </h1>
 
@@ -221,7 +221,7 @@ const ArticlePage = () => {
           </header>
 
           {/* Mídia Hero: Vídeo ou Imagem com Efeito de Névoa Cinemática */}
-          <div className="article-media mb-16 -mx-6 md:-mx-32 relative group">
+          <div className="article-media mb-16 -mx-4 sm:-mx-6 md:-mx-8 lg:-mx-32 relative group">
             <div className="relative overflow-hidden md:rounded-[2.5rem] shadow-[0_30px_60px_rgba(0,0,0,0.5)] bg-black">
               {videoUrl ? (
                 <div className="relative aspect-video">
@@ -253,40 +253,67 @@ const ArticlePage = () => {
             >
               <style>{`
                 .prose p {
-                  font-size: 1.25rem !important;
-                  line-height: 2 !important;
-                  margin-bottom: 2.5rem;
+                  font-size: 1.1rem !important;
+                  line-height: 1.8 !important;
+                  margin-bottom: 1.75rem;
                   text-align: justify;
                   color: inherit;
                   opacity: 0.9;
+                }
+                @media (min-width: 768px) {
+                  .prose p {
+                    font-size: 1.25rem !important;
+                    line-height: 2 !important;
+                    margin-bottom: 2.5rem;
+                  }
                 }
                 /* Capitular Premium (Drop Cap) */
                 .article-rich-content p:first-of-type::first-letter,
                 .prose p:first-of-type::first-letter {
                   font-family: 'Playfair Display', serif !important;
-                  font-size: 4.5rem !important;
+                  font-size: 3.5rem !important;
                   font-weight: 700 !important;
                   float: left !important;
                   line-height: 0.82 !important;
-                  margin-top: 0.5rem !important;
-                  margin-right: 0.75rem !important;
+                  margin-top: 0.25rem !important;
+                  margin-right: 0.5rem !important;
                   color: #d97706 !important;
                   text-transform: uppercase !important;
+                }
+                @media (min-width: 768px) {
+                  .article-rich-content p:first-of-type::first-letter,
+                  .prose p:first-of-type::first-letter {
+                    font-size: 4.5rem !important;
+                    margin-top: 0.5rem !important;
+                    margin-right: 0.75rem !important;
+                  }
                 }
                 .prose h2, .prose h3 {
                   font-family: 'Playfair Display', serif !important;
                   font-weight: 700;
-                  margin-top: 4rem;
-                  margin-bottom: 1.5rem;
+                  margin-top: 3rem;
+                  margin-bottom: 1.25rem;
                   letter-spacing: -0.02em;
+                }
+                @media (min-width: 768px) {
+                  .prose h2, .prose h3 {
+                    margin-top: 4rem;
+                    margin-bottom: 1.5rem;
+                  }
                 }
                 /* Estilo para vídeos embutidos no corpo do texto */
                 .prose-video-container {
-                  margin: 4rem -2rem;
-                  border-radius: 1.5rem;
+                  margin: 2rem 0;
+                  border-radius: 1rem;
                   overflow: hidden;
                   position: relative;
                   background: black;
+                }
+                @media (min-width: 768px) {
+                  .prose-video-container {
+                    margin: 4rem -2rem;
+                    border-radius: 1.5rem;
+                  }
                 }
                 .dark .prose-video-fog {
                   position: absolute;

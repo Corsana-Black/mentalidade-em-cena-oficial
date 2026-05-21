@@ -55,7 +55,7 @@ const Newsletter = () => {
   return (
     <div 
       ref={containerRef}
-      className="relative overflow-hidden rounded-[2.5rem] bg-[#0D0D12] border border-[#C9A84C]/20 p-10 md:p-16 text-center shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
+      className="relative overflow-hidden rounded-2xl md:rounded-[2.5rem] bg-[#0D0D12] border border-[#C9A84C]/20 p-6 sm:p-10 md:p-16 text-center shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
     >
       {/* SVG Turbulence Noise */}
       <svg className="absolute inset-0 w-full h-full opacity-[0.05] pointer-events-none mix-blend-overlay">
@@ -66,10 +66,10 @@ const Newsletter = () => {
       </svg>
 
       <div className="relative z-10 max-w-2xl mx-auto">
-        <h3 className="newsletter-anim font-serif text-3xl md:text-5xl text-[#FAF8F5] mb-4 tracking-tight">
+        <h3 className="newsletter-anim font-serif text-2xl md:text-4xl lg:text-5xl text-[#FAF8F5] mb-4 tracking-tight">
           Acesse o Inacessível
         </h3>
-        <p className="newsletter-anim text-[#FAF8F5]/60 text-lg mb-10 max-w-lg mx-auto" style={{ fontFamily: "'Inter', sans-serif" }}>
+        <p className="newsletter-anim text-[#FAF8F5]/60 text-sm sm:text-base md:text-lg mb-6 md:mb-10 max-w-lg mx-auto" style={{ fontFamily: "'Inter', sans-serif" }}>
           Receba ensaios profundos e análises táticas que não publicamos na superfície. Sem spam. Apenas cinema e alta performance.
         </p>
 

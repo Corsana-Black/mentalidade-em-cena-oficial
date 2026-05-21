@@ -153,8 +153,8 @@ const Index = () => {
       <Hero />
 
       {/* ═══ MANIFESTO / CURADORIA ═══ */}
-      <section className="py-32 px-12 bg-[#0E0E13]">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
+      <section className="py-16 md:py-32 px-4 sm:px-8 md:px-12 bg-[#0E0E13] overflow-hidden">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-center">
           <div className="md:col-span-5 relative">
             <div className="aspect-[4/5] bg-[#1b1b20] overflow-hidden relative group">
               <img
@@ -170,10 +170,10 @@ const Index = () => {
             <span className="text-[#E6C364] font-label text-xs tracking-widest uppercase mb-4 block">
               A Curadoria
             </span>
-            <h2 className="font-headline text-5xl text-[#FAF8F5] leading-tight mb-8">
+            <h2 className="font-headline text-3xl sm:text-4xl lg:text-5xl text-[#FAF8F5] leading-tight mb-6 md:mb-8">
               Onde a Sétima Arte encontra a Maestria dos Negócios.
             </h2>
-            <p className="text-[#d0c5b2] text-lg leading-relaxed mb-10 max-w-xl">
+            <p className="text-[#d0c5b2] text-base md:text-lg leading-relaxed mb-8 md:mb-10 max-w-xl">
               Não assistimos para entreter, assistimos para dissecar. Cada frame esconde uma estratégia, cada diálogo é um pitch de vendas, e cada arco de personagem é uma lição de liderança. Bem-vindo ao Atelier da Mentalidade.
             </p>
             <Link to="/manifesto" className="flex items-center gap-4 group cursor-pointer">

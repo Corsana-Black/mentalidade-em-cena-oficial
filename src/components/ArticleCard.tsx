@@ -25,7 +25,7 @@ const ArticleCard = ({ article, index = 0, isFeatured = false }: { article: any;
     >
       <article
         className="
-          bg-[#111118] rounded-xl border border-[#C9A84C]/15 overflow-hidden flex flex-col 
+          relative bg-[#111118] rounded-xl border border-[#C9A84C]/15 overflow-hidden flex flex-col 
           transition-all duration-500 hover:translate-y-[-8px] hover:shadow-[0_30px_60px_rgba(0,0,0,0.6)]
           h-full w-full
         "
@@ -42,23 +42,23 @@ const ArticleCard = ({ article, index = 0, isFeatured = false }: { article: any;
               <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-[#111118] hidden md:block"></div>
               <div className="absolute inset-0 bg-gradient-to-t from-[#111118] via-transparent to-transparent md:hidden"></div>
             </div>
-            <div className="p-12 flex flex-col justify-center">
+            <div className="p-6 sm:p-8 md:p-12 flex flex-col justify-center">
               <div className="absolute top-6 left-6 md:static md:mb-6">
                 <span className="bg-[#0E0E13]/80 backdrop-blur-md px-4 py-1.5 rounded-full font-label text-[0.65rem] tracking-widest uppercase text-[#C9A84C]">
                   {article.category || "Destaque"}
                 </span>
               </div>
-              <div className="flex items-center gap-4 mb-4 text-[#D0C5B2]/60 font-label text-[0.7rem] uppercase tracking-widest">
+              <div className="flex items-center gap-4 mb-4 mt-6 md:mt-0 text-[#D0C5B2]/60 font-label text-[0.7rem] uppercase tracking-widest">
                 <span>{formatDate(date)}</span>
                 <span className="w-1 h-1 bg-[#4d4637]/30 rounded-full"></span>
                 <span className="flex items-center gap-1">
                   <span className="material-symbols-outlined text-sm">visibility</span> {formatCount(article.views || 0)}
                 </span>
               </div>
-              <h3 className="text-4xl md:text-5xl font-headline text-[#FAF8F5] mb-8 leading-tight group-hover:text-[#E6C364] transition-colors">
+              <h3 className="text-2xl sm:text-4xl md:text-5xl font-headline text-[#FAF8F5] mb-6 md:mb-8 leading-tight group-hover:text-[#E6C364] transition-colors">
                 {article.title}
               </h3>
-              <p className="text-[#D0C5B2] text-lg mb-8 line-clamp-3 italic">
+              <p className="text-[#D0C5B2] text-base md:text-lg mb-6 md:mb-8 line-clamp-3 italic">
                 {content}
               </p>
               <button className="w-fit flex items-center gap-4 px-8 py-3 rounded-full bg-gradient-to-r from-[#E6C364] to-[#C9A84C] text-[#3d2e00] font-label text-[0.75rem] uppercase tracking-[0.15em] transition-all hover:shadow-[0_10px_30px_rgba(230,195,100,0.3)] active:scale-95">

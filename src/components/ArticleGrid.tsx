@@ -45,11 +45,11 @@ const ArticleGrid = ({ articles }: ArticleGridProps) => {
     <section
       ref={sectionRef}
       id="vitrine-premium"
-      className="relative mx-auto max-w-screen-2xl px-8 md:px-16 py-24"
+      className="relative mx-auto max-w-screen-2xl px-4 sm:px-8 md:px-16 py-12 md:py-24"
     >
 
       {/* ── Section Header — always visible, no animation ── */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-6">
+      <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 md:mb-20 gap-6">
         <div className="space-y-4">
           <div className="flex items-center gap-4">
             <span className="font-label text-[0.65rem] tracking-[0.2em] uppercase text-[#C9A84C] border border-[#C9A84C]/30 px-3 py-1 rounded-full bg-[#C9A84C]/5">
@@ -60,13 +60,13 @@ const ArticleGrid = ({ articles }: ArticleGridProps) => {
               <span className="font-label text-[0.65rem] tracking-wider uppercase text-[#D0C5B2]">Curadoria Ativa</span>
             </div>
           </div>
-          <h1 className="text-6xl md:text-8xl font-headline text-[#FAF8F5] tracking-tighter leading-[1.1]">
+          <h1 className="text-4xl sm:text-6xl lg:text-8xl font-headline text-[#FAF8F5] tracking-tighter leading-[1.1]">
             A Vitrine <br /> Premium
           </h1>
         </div>
 
         <div className="max-w-md">
-          <p className="text-[#D0C5B2] text-lg leading-relaxed italic">
+          <p className="text-[#D0C5B2] text-base md:text-lg leading-relaxed italic">
             Uma curadoria meticulosa de narrativas visuais e ensaios técnicos desenhados para a elite digital. Explore a convergência entre arte e performance.
           </p>
         </div>
@@ -74,7 +74,7 @@ const ArticleGrid = ({ articles }: ArticleGridProps) => {
 
       {/* ── Cards Grid ── */}
       {articles.length > 0 ? (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 md:gap-12">
           {articles.map((a, i) => (
             <div key={a.id} className={`vitrine-card ${i === 3 ? 'md:col-span-2' : ''}`}>
               <ArticleCard article={a} index={i} isFeatured={i === 3} />

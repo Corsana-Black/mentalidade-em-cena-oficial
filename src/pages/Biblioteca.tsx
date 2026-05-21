@@ -53,15 +53,15 @@ export default function Biblioteca() {
       
       <Header />
       
-      <div className="mx-auto max-w-5xl px-4 pt-32 pb-24 md:px-6 relative z-10">
+      <div className="mx-auto max-w-5xl px-4 sm:px-6 md:px-8 relative z-10 pt-32 pb-24">
         <div className="archive-anim mb-16 flex flex-col items-center gap-5 text-center">
           <div className="h-16 w-16 bg-[#C9A84C]/10 rounded-full flex items-center justify-center border border-[#C9A84C]/30 shadow-[0_0_30px_rgba(201,168,76,0.15)]">
             <BookOpen className="h-8 w-8 text-[#C9A84C]" />
           </div>
-          <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-[#FAF8F5] mt-4">
+          <h1 className="font-serif text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight text-[#FAF8F5] mt-4">
             O Acervo de Inteligência
           </h1>
-          <p className="text-[#FAF8F5]/60 max-w-2xl mx-auto font-light text-lg italic mt-2" style={{ fontFamily: "'Inter', sans-serif" }}>
+          <p className="text-[#FAF8F5]/60 max-w-2xl mx-auto font-light text-sm sm:text-base md:text-lg italic mt-2" style={{ fontFamily: "'Inter', sans-serif" }}>
             Arquivos de estratégia e liderança. O conhecimento tático do Mentalidade em Cena está totalmente catalogado e aberto aqui.
           </p>
           <div className="h-[1px] w-24 bg-[#C9A84C]/40 my-6 mx-auto"></div>
@@ -72,15 +72,15 @@ export default function Biblioteca() {
           {categories.map((cat, index) => (
             <div 
               key={index} 
-              className="archive-anim bg-[#111118] border border-[#C9A84C]/10 rounded-[2.5rem] p-10 md:p-12 relative overflow-hidden flex flex-col justify-between group hover:border-[#C9A84C]/30 transition-colors duration-500 shadow-2xl"
+              className="archive-anim bg-[#111118] border border-[#C9A84C]/10 rounded-2xl md:rounded-[2.5rem] p-6 sm:p-8 md:p-12 relative overflow-hidden flex flex-col justify-between group hover:border-[#C9A84C]/30 transition-colors duration-500 shadow-2xl"
             >
               <div className="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-[#C9A84C]/20 to-transparent"></div>
               
               <div className="mb-10">
-                <h3 className="text-3xl font-bold font-serif text-[#FAF8F5] mb-4 group-hover:text-[#C9A84C] transition-colors duration-500">
+                <h3 className="text-2xl sm:text-3xl font-bold font-serif text-[#FAF8F5] mb-4 group-hover:text-[#C9A84C] transition-colors duration-500">
                   {cat.title}
                 </h3>
-                <p className="text-[#FAF8F5]/60 text-base leading-relaxed" style={{ fontFamily: "'Inter', sans-serif" }}>
+                <p className="text-[#FAF8F5]/60 text-sm sm:text-base leading-relaxed" style={{ fontFamily: "'Inter', sans-serif" }}>
                   {cat.description}
                 </p>
               </div>

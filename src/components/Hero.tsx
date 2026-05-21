@@ -101,30 +101,30 @@ const Hero = () => {
       </div>
 
       {/* Content Container */}
-      <div className="relative z-20 w-full max-w-6xl px-12 flex flex-col items-center text-center">
-        {/* Corner Accents */}
-        <div ref={cornerTLRef} className="absolute -top-12 -left-4 corner-accent border-t border-l opacity-40"></div>
-        <div className="absolute -top-12 -right-4 corner-accent border-t border-r opacity-40"></div>
-        <div className="absolute -bottom-12 -left-4 corner-accent border-b border-l opacity-40"></div>
-        <div ref={cornerBRRef} className="absolute -bottom-12 -right-4 corner-accent border-b border-r opacity-40"></div>
+      <div className="relative z-20 w-full max-w-6xl px-6 sm:px-12 flex flex-col items-center text-center">
+        {/* Corner Accents - Hidden on very small mobile for a cleaner aesthetic */}
+        <div ref={cornerTLRef} className="absolute -top-12 -left-2 sm:-left-4 corner-accent border-t border-l opacity-40 hidden sm:block"></div>
+        <div className="absolute -top-12 -right-2 sm:-right-4 corner-accent border-t border-r opacity-40 hidden sm:block"></div>
+        <div className="absolute -bottom-12 -left-2 sm:-left-4 corner-accent border-b border-l opacity-40 hidden sm:block"></div>
+        <div className="absolute -bottom-12 -right-2 sm:-right-4 corner-accent border-b border-r opacity-40 hidden sm:block"></div>
 
         {/* Badge */}
-        <div ref={tagRef} className="mb-8 px-6 py-1.5 border border-[#E6C364]/40 rounded-full">
-          <span className="text-[10px] tracking-[0.3em] uppercase text-[#E6C364] font-label">Editorial Cinematográfico</span>
+        <div ref={tagRef} className="mb-6 md:mb-8 px-4 sm:px-6 py-1.5 border border-[#E6C364]/40 rounded-full">
+          <span className="text-[9px] sm:text-[10px] tracking-[0.3em] uppercase text-[#E6C364] font-label">Editorial Cinematográfico</span>
         </div>
 
         {/* Title Section */}
-        <h1 ref={titleRef} className="font-headline text-7xl md:text-9xl tracking-tighter leading-none mb-6 select-none">
+        <h1 ref={titleRef} className="font-headline text-4xl sm:text-7xl md:text-9xl tracking-tighter leading-none mb-6 select-none flex flex-col md:block">
           <span className="hero-word text-[#FAF8F5]">Mentalidade</span>
-          <span className="hero-word italic text-[#C9A84C] text-5xl md:text-7xl block md:inline mx-4">em</span>
+          <span className="hero-word italic text-[#C9A84C] text-2xl sm:text-5xl md:text-7xl my-2 md:my-0 md:inline mx-4">em</span>
           <span className="hero-word gold-shimmer">Cena</span>
         </h1>
 
         {/* Divider */}
-        <div ref={dividerRef} className="w-24 h-px bg-gradient-to-r from-transparent via-[#C9A84C] to-transparent mb-8"></div>
+        <div ref={dividerRef} className="w-20 sm:w-24 h-px bg-gradient-to-r from-transparent via-[#C9A84C] to-transparent mb-6 md:mb-8"></div>
 
         {/* Subtitle */}
-        <p ref={subtitleRef} className="max-w-2xl text-lg md:text-xl text-[#d0c5b2] font-light leading-relaxed tracking-wide">
+        <p ref={subtitleRef} className="max-w-2xl text-sm sm:text-base md:text-lg text-[#d0c5b2] font-light leading-relaxed tracking-wide">
           Transformando filmes, séries, animes e doramas em lições poderosas de <span className="text-[#FAF8F5] font-medium">empreendedorismo</span> e <span className="text-[#FAF8F5] font-medium">carreira</span>.
         </p>
 

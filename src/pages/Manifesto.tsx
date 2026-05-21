@@ -32,7 +32,7 @@ export default function Manifesto() {
           </Link>
         </div>
 
-        <div className="max-w-4xl mx-auto p-8 md:p-12 rounded-[2.5rem] border border-[#C9A84C]/20 bg-[#111118] shadow-2xl relative overflow-hidden">
+        <div className="max-w-4xl mx-auto p-4 sm:p-8 md:p-12 rounded-2xl md:rounded-[2.5rem] border border-[#C9A84C]/20 bg-[#111118] shadow-2xl relative overflow-hidden">
           {/* Inner glow */}
           <div className="absolute top-0 right-0 w-64 h-64 bg-[radial-gradient(ellipse_at_top_right,rgba(201,168,76,0.1)_0%,transparent_70%)] pointer-events-none" />
 
@@ -49,7 +49,7 @@ export default function Manifesto() {
 
             <p>A maior tragédia da gestão moderna é a crença de que a pressão é um erro do sistema, quando, na verdade, é o motor da metamorfose. Quem foge da dor do crescimento, estagna na ilusão da segurança.</p>
 
-            <div className="my-12 p-8 rounded-3xl border-l-4 border-[#C9A84C] bg-[#C9A84C]/[0.04]">
+            <div className="my-6 md:my-12 p-4 sm:p-8 rounded-2xl sm:rounded-3xl border-l-4 border-[#C9A84C] bg-[#C9A84C]/[0.04]">
               <h2 className="text-2xl font-bold mb-4 text-[#FAF8F5] font-['Playfair_Display']">A Lição do Mandacaru</h2>
               <p className="mb-4">No sertão do Nordeste brasileiro, existe o maior arquétipo de alta gestão e antifragilidade já desenhado pela natureza: o Mandacaru. Ele não chora a ausência de chuva. Ele não se vitimiza pela escassez do ambiente. Ele usa a extrema pressão climática e a aridez do solo para reter água, criar espinhos de proteção e, no pico da seca, dar a flor mais bela da caatinga.</p>
               <p>O Mandacaru não sobrevive <em className="italic">apesar</em> do caos. Ele prospera <em className="italic">através</em> dele.</p>
@@ -57,12 +57,12 @@ export default function Manifesto() {
 
             <p>Essa é a essência do <strong className="text-[#FAF8F5]">Mentalidade em Cena</strong>. Não somos motivacionais. Não vendemos atalhos. Nós destilamos o Soro da Realidade.</p>
 
-            <blockquote className="my-12 text-2xl md:text-3xl font-light italic leading-snug text-[#C9A84C] font-['Playfair_Display']">
+            <blockquote className="my-6 md:my-12 text-xl sm:text-2xl md:text-3xl font-light italic leading-snug text-[#C9A84C] font-['Playfair_Display']">
               "O otimista é um tolo. O pessimista, um chato. Bom mesmo é ser um realista esperançoso."<br />
               <span className="text-sm font-bold uppercase tracking-widest text-zinc-500 mt-4 block font-['Inter']">— Ariano Suassuna</span>
             </blockquote>
 
-            <div className="grid md:grid-cols-3 gap-6 my-12">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 my-6 md:my-12">
               <div className="p-6 rounded-2xl border border-white/5 bg-[#0D0D12]/50">
                 <h3 className="font-bold text-[#FAF8F5] mb-2 font-['Playfair_Display'] text-xl">O Otimista (O Tolo)</h3>
                 <p className="text-sm text-[#D0C5B2]">Ignora os dados. Acredita que o negócio vai prosperar apenas porque trabalha muito, cego à granada que já caiu no centro da sala de reuniões.</p>
