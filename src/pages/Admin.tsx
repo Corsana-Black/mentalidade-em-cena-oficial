@@ -55,6 +55,12 @@ const Admin = () => {
     }
   }, [user, navigate, authLoading]);
 
+  useEffect(() => {
+    supabase.auth.getSession().then(({ data: { session } }) => {
+      if (!session) navigate('/');
+    });
+  }, [navigate]);
+
   if (authLoading) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-neutral-50 dark:bg-[#09090b]">
@@ -69,6 +75,13 @@ const Admin = () => {
 
   const handleDelete = async (id: string) => {
     if (!window.confirm("Tem certeza que deseja excluir este artigo?")) return;
+    
+    const { data: { session } } = await supabase.auth.getSession();
+    if (!session) {
+      toast.error("Acesso negado. Sessão inválida ou expirada.");
+      return;
+    }
+
     try {
       const { error } = await supabase.from('articles').delete().eq('id', id);
       if (error) throw error;
@@ -108,6 +121,12 @@ const Admin = () => {
     const file = e.target.files?.[0];
     if (!file) return;
 
+    const { data: { session } } = await supabase.auth.getSession();
+    if (!session) {
+      toast.error("Acesso negado. Sessão inválida ou expirada.");
+      return;
+    }
+
     try {
       setIsUploadingImage(true);
       const fileExt = file.name.split('.').pop();
@@ -137,6 +156,12 @@ const Admin = () => {
     
     if (!title || !category || !content) {
       toast.error("Preencha todos os campos obrigatórios.");
+      return;
+    }
+
+    const { data: { session } } = await supabase.auth.getSession();
+    if (!session) {
+      toast.error("Acesso negado. Sessão inválida ou expirada.");
       return;
     }
 

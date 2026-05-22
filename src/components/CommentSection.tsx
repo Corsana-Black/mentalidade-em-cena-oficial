@@ -79,6 +79,11 @@ const CommentSection = ({ articleId, user }: CommentSectionProps) => {
       toast.error("Você precisa estar logado para comentar.");
       return;
     }
+    const { data: { session } } = await supabase.auth.getSession();
+    if (!session) {
+      toast.error("Sua sessão expirou. Por favor, faça login novamente.");
+      return;
+    }
     if (!newComment.trim()) {
       toast.error("O comentário não pode estar vazio.");
       return;
